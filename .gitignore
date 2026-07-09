@@ -1,0 +1,125 @@
+# ============================================
+# Python 프로젝트 .gitignore
+# 작성자: BULTAN (채봉현)
+# 작성일: 2026-07-09
+# ============================================
+
+# ────────────────────────────────
+# 🐍 Python 가상환경 (Virtual Environments)
+# ────────────────────────────────
+myenv/
+venv/
+env/
+ENV/
+.venv/
+
+# ────────────────────────────────
+# 🗑️ Python 캐시 및 컴파일 파일
+# ────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ────────────────────────────────
+# 📦 배포 / 패키징 관련
+# ────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ────────────────────────────────
+# 🧪 테스트 / 커버리지
+# ────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# ────────────────────────────────
+# ⚙️ IDE / 에디터 설정
+# ────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ────────────────────────────────
+# 🔐 환경변수 / 비밀 정보 (매우 중요!)
+# ────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+config.ini
+
+# ────────────────────────────────
+# 📓 Jupyter Notebook
+# ────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ────────────────────────────────
+# 📊 로그 및 데이터베이스
+# ────────────────────────────────
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# ────────────────────────────────
+# 💻 운영체제 관련 (OS-specific)
+# ────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Linux
+*~
+.directory
+
+# ────────────────────────────────
+# 🛠️ 기타 (Miscellaneous)
+# ────────────────────────────────
+*.bak
+*.tmp
+*.temp
+node_modules/
+myenv/
+# Python 가상환경
+myenv/
+venv/
+.venv/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# VS Code 설정
+.vscode/
+
+# 환경변수 (비밀정보!)
+.env
+
+# 로그 파일
+*.log
+
+# OS 파일
+.DS_Store
+Thumbs.db
